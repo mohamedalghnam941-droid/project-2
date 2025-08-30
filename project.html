@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Coffee Shop</title>
+  <link rel="stylesheet" href="stylee.css" />
+</head>
+<body>
+
+  <header class="header">
+  <div class="banner">
+    <img src="images/back.jpg.jpg" alt=" Mandoo Coffee  Banner" />
+
+    <nav class="nav">
+      <div class="site-title">☕  Mandoo Coffee</div>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    </div>
+    <div class="cart">
+      <h3>Cart</h3>
+      <ul id="cart-list">
+      </ul>
+      <p>Total: <span id="total">0</span> items</p>
+      <p>Total Price: <span id="total-price">0</span> EGP</p>
+      <button class="close-cart">Clear Cart</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <section class="products">
+
+      <div class="product">
+        <img src="images/coffee.jpg.jpg" alt="Coffee" />
+        <div class="product-name">Coffee</div>
+        <div class="product-price" data-price="100">100 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/Tea.jpg.jpeg" alt="Tea" />
+        <div class="product-name">Tea</div>
+        <div class="product-price" data-price="10">10 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/Juice.jpg.jpeg" alt="Juice" />
+        <div class="product-name">Juice</div>
+        <div class="product-price" data-price="35">35 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/Hot Chocolate.jpg.jpeg" alt="Hot Chocolate" />
+        <div class="product-name">Hot Chocolate</div>
+        <div class="product-price" data-price="90">90 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/Hibiscus.jpg.jpeg" alt="Hibiscus" />
+        <div class="product-name">Hibiscus</div>
+        <div class="product-price" data-price="25">25 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/Anise.jpg.jpeg" alt="Anise" />
+        <div class="product-name">Anise</div>
+        <div class="product-price" data-price="15">15 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/Mint.jpg.jpeg" alt="Mint" />
+        <div class="product-name">Mint</div>
+        <div class="product-price" data-price="15">15 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/Cappuccino.jpg.jpeg" alt="Cappuccino" />
+        <div class="product-name">Cappuccino</div>
+        <div class="product-price" data-price="20">20 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/Double Shot.jpg.jpeg" alt="Double Shot" />
+        <div class="product-name">Double Shot</div>
+        <div class="product-price" data-price="30">30 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/Mocha.jpg.jpeg" alt="Mocha" />
+        <div class="product-name">Mocha</div>
+        <div class="product-price" data-price="40">40 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/Oreo.jpg.jpeg" alt="Oreo" />
+        <div class="product-name">Oreo</div>
+        <div class="product-price" data-price="70">70 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/Vanilla.jpg.jpeg" alt="Vanilla" />
+        <div class="product-name">Vanilla</div>
+        <div class="product-price" data-price="50">50 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+      <div class="product">
+        <img src="images/Milkshake.jpg" alt="Milkshake" />
+        <div class="product-name">Milkshake</div>
+        <div class="product-price" data-price="120">120 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/Frappe.jpg" alt="Frappe" />
+        <div class="product-name">Frappe</div>
+        <div class="product-price" data-price="130">130 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/Smoothies.jpg" alt="Smoothies" />
+        <div class="product-name">Smoothies</div>
+        <div class="product-price" data-price="140">140 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+<div class="product">
+        <img src="images/Mojito.jpg" alt="Mojito" />
+        <div class="product-name">Mojito</div>
+        <div class="product-price" data-price="145">145 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/Iced Spanish Latte.jpg" alt="Iced Spanish Latte" />
+        <div class="product-name">Iced Spanish Latte</div>
+        <div class="product-price" data-price="150">150 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/Mango.jpg" alt="Mango" />
+        <div class="product-name">Mango</div>
+        <div class="product-price" data-price="55">55 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/Strawberry.jpg" alt="Strawberry" />
+        <div class="product-name">Strawberry</div>
+        <div class="product-price" data-price="65">65 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/pineapple.jpg" alt="pineapple" />
+        <div class="product-name">pineapple</div>
+        <div class="product-price" data-price="75">75 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/orange.jpg" alt="orange" />
+        <div class="product-name">orange</div>
+        <div class="product-price" data-price="25">25 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/Ballaban Banana.jpg" alt="Ballaban Banana" />
+        <div class="product-name">Ballaban Banana</div>
+        <div class="product-price" data-price="70">70 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/cocktail.jpg" alt="cocktail" />
+        <div class="product-name">cocktail</div>
+        <div class="product-price" data-price="110">110 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="images/Guava.jpg" alt="Guava" />
+        <div class="product-name">Guava</div>
+        <div class="product-price" data-price="60">60 EGP</div>
+        <div class="controls">
+          <button class="add">+</button>
+          <button class="remove">-</button>
+        </div>
+    </section>
+  </div>
+
+
+  <footer class="footer">
+    <footer>
+    <p>&copy; Mandoo Coffee.</p>   
+    <section class="contact">
+  <h2>Contact Us</h2>
+  <p>📞 Phone: 01011952002</p>
+  <p>✉️ Email: <a href=" MandooCoffee9522@example.com">MandooCoffee9522@example.com</a></p>
+</section>
+
+    <nav>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+      <a href="#">Help</a>
+    </nav>
+  </footer>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
